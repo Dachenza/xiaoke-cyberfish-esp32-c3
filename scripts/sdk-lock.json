@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/espressif/esp-idf.git",
+  "branch": "release/v6.1",
+  "commit": "051e4c4eb20346e043cdd47bc388fde75ff8af63",
+  "version": "6.1.1",
+  "upstream": "https://github.com/78/xiaozhi-esp32",
+  "upstream_commit": "a78ca19d5bc9a12ee0853b9f509530276d36aa03"
+}

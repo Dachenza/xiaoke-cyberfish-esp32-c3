@@ -1,0 +1,32 @@
+{
+  "name": "esp32-c3-supermini-st7789-240x240",
+  "target": "esp32c3",
+  "flash_mb": 4,
+  "psram": "none",
+  "screen": [
+    240,
+    240
+  ],
+  "logical_canvas": [
+    240,
+    240
+  ],
+  "input": "single-button-gesture",
+  "exit_gpio": 9,
+  "hardware_verified": false,
+  "chip_revision": {
+    "minimum": 0,
+    "maximum": 199,
+    "sdkconfig": [
+      "CONFIG_ESP32C3_REV_MIN_0=y"
+    ]
+  },
+  "display_profile": {
+    "driver": "st7789",
+    "width": 240,
+    "height": 240,
+    "orientation": "native",
+    "orientation_verified": false,
+    "safe_inset_px": 0
+  }
+}
